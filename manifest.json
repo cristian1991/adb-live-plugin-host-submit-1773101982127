@@ -1,0 +1,30 @@
+{
+  "name": "plugin-live-host-submit-1773101982127",
+  "displayName": "Declared Host Submit Test",
+  "version": "1.0.0",
+  "description": "Declared Host Submit Test submit plugin used for live marketplace validator verification.",
+  "type": "feature",
+  "tier": "community",
+  "license": "MIT",
+  "generator": "./generator.js",
+  "portability": {
+    "status": "portable",
+    "frameworksSupported": [
+      "next"
+    ],
+    "adapters": [
+      "scaffold"
+    ],
+    "adapterConstraints": {
+      "next": {
+        "scaffold": "full"
+      }
+    }
+  },
+  "networkAccess": {
+    "allowedHosts": [
+      "api.stripe.com"
+    ],
+    "notes": "Uses Stripe for integration setup."
+  }
+}

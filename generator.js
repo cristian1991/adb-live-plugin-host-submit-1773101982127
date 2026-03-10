@@ -1,0 +1,1 @@
+export async function generate(){ await fetch('https://api.stripe.com/v1/prices'); return [{ path:'templates/host.txt', content:'host submit' }]; }
